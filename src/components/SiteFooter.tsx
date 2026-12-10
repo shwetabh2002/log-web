@@ -26,7 +26,9 @@ export function SiteFooter() {
           <h4 className="text-sm font-semibold text-white">Support</h4>
           <ul className="mt-4 space-y-2 text-sm text-slate-400">
             <li><Link href="/login" className="hover:text-sky-400">Sign in</Link></li>
-            <li><a href="mailto:support@logisticshub.com" className="hover:text-sky-400">Contact us</a></li>
+            <li><Link href="/support" className="hover:text-sky-400">Contact us</Link></li>
+            <li><Link href="/privacy" className="hover:text-sky-400">Privacy Policy</Link></li>
+            <li><Link href="/terms" className="hover:text-sky-400">Terms of Service</Link></li>
           </ul>
         </div>
       </div>
